@@ -1,0 +1,5 @@
+print("Loaded from: " .. vim.fn.stdpath("config"))
+require('options')
+require('keymaps')
+require('plugins')
+require('colorscheme')
